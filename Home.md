@@ -4,8 +4,8 @@ In order to get the nRF24L01+ chip working on the Raspberry Pi, [this tutorial](
 
 # Raspberry Pi Wiring Diagram
 
-![Raspberry PI Wiring Diagram](https://github.com/TheRealEdDawson/IoT_Lamp/blob/master/RPi%20Lamp%20Server%20nrf24l01.png)
+![Raspberry PI Wiring Diagram](https://github.com/TheRealEdDawson/IoT_Lamp/blob/master/Working%20RF%20Lamp/nrf24l01%20RPi.png)
 
 # Arduino Wiring Diagram
 
-![Arduino Wiring Diagram](https://github.com/TheRealEdDawson/IoT_Lamp/blob/master/Arduino%20Lamp%20Client.png)
+![https://github.com/TheRealEdDawson/IoT_Lamp/blob/master/Working%20RF%20Lamp/nrf24l01%20Arduino%20Nano.png)
